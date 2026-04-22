@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#918fa1",
+                        "on-surface": "#e5e2e1",
+                        "surface-container-low": "#1c1b1b",
+                        "surface-container-highest": "#353534",
+                        "secondary": "#c3c0ff",
+                        "error-container": "#93000a",
+                        "error": "#ffb4ab",
+                        "on-secondary-fixed": "#140f54",
+                        "background": "#131313",
+                        "surface-tint": "#c3c0ff",
+                        "surface-variant": "#353534",
+                        "on-background": "#e5e2e1",
+                        "primary-fixed": "#e2dfff",
+                        "on-primary-fixed": "#0f0069",
+                        "on-tertiary-container": "#ffd2be",
+                        "inverse-on-surface": "#313030",
+                        "surface-container": "#201f1f",
+                        "surface-container-high": "#2a2a2a",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "tertiary-container": "#a44100",
+                        "on-primary-container": "#dad7ff",
+                        "on-secondary-container": "#b0aef9",
+                        "tertiary": "#ffb695",
+                        "secondary-fixed-dim": "#c3c0ff",
+                        "surface-dim": "#131313",
+                        "on-tertiary-fixed": "#351000",
+                        "primary-container": "#4f46e5",
+                        "on-error-container": "#ffdad6",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "secondary-container": "#413f82",
+                        "surface": "#131313",
+                        "on-tertiary": "#571f00",
+                        "primary": "#c3c0ff",
+                        "surface-container-lowest": "#0e0e0e",
+                        "outline-variant": "#464555",
+                        "on-secondary": "#2a276a",
+                        "on-error": "#690005",
+                        "on-surface-variant": "#c7c4d8",
+                        "tertiary-fixed": "#ffdbcc",
+                        "surface-bright": "#3a3939",
+                        "on-secondary-fixed-variant": "#413f82",
+                        "inverse-primary": "#4d44e3",
+                        "on-primary": "#1d00a5",
+                        "inverse-surface": "#e5e2e1",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "secondary-fixed": "#e2dfff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "display": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(53, 53, 52, 0.4);
+            backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(145, 143, 161, 0.1);
+            border-left: 1px solid rgba(145, 143, 161, 0.1);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(195, 192, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/60 backdrop-blur-xl dark:bg-[#131313]/60 shadow-[0_8px_32px_0_rgba(79,70,229,0.08)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-10 py-6">
+<div class="font-manrope text-2xl font-black tracking-tighter text-[#e5e2e1]">DaCodes</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-manrope tracking-tight font-bold uppercase text-sm text-[#e5e2e1]/70 hover:text-[#c3c0ff] transition-all duration-300" href="#">Expertise</a>
+<a class="font-manrope tracking-tight font-bold uppercase text-sm text-[#e5e2e1]/70 hover:text-[#c3c0ff] transition-all duration-300" href="#">Process</a>
+<a class="font-manrope tracking-tight font-bold uppercase text-sm text-[#e5e2e1]/70 hover:text-[#c3c0ff] transition-all duration-300" href="#">Portfolio</a>
+<a class="font-manrope tracking-tight font-bold uppercase text-sm text-[#e5e2e1]/70 hover:text-[#c3c0ff] transition-all duration-300" href="#">Team</a>
+<a class="font-manrope tracking-tight font-bold uppercase text-sm text-[#e5e2e1]/70 hover:text-[#c3c0ff] transition-all duration-300" href="#">Insights</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2.5 rounded-md font-manrope font-bold text-xs uppercase tracking-widest hover:opacity-80 active:scale-[0.98] transition-all">
+                Build with us
+            </button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center px-10 overflow-hidden">
+<!-- Decorative Background Element -->
+<div class="absolute -top-24 -right-24 w-[600px] h-[600px] bg-primary-container/10 blur-[120px] rounded-full"></div>
+<div class="absolute top-1/2 left-1/4 w-[400px] h-[400px] bg-secondary-container/5 blur-[100px] rounded-full"></div>
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 relative z-10">
+<div class="lg:col-span-8 flex flex-col justify-center">
+<span class="text-primary font-bold tracking-[0.3em] uppercase text-xs mb-6">Digital Infrastructure Architects</span>
+<h1 class="font-display font-black text-6xl md:text-8xl leading-[1.05] tracking-tighter mb-8 text-on-surface">
+                        Engineering <span class="text-primary text-glow">Excellence</span> in Every Line of Code
+                    </h1>
+<p class="text-on-surface-variant text-lg md:text-xl max-w-2xl leading-relaxed mb-12 font-light">
+                        We partner with ambitious enterprises to build resilient, scalable software architectures that define the next generation of digital industries.
+                    </p>
+<div class="flex flex-wrap gap-6">
+<button class="bg-primary-container text-on-primary-container px-10 py-5 rounded-md font-display font-bold text-sm uppercase tracking-widest shadow-[0_0_40px_rgba(79,70,229,0.3)] hover:brightness-110 active:scale-95 transition-all">
+                            Get a Quote
+                        </button>
+<button class="bg-surface-container-high text-on-surface px-10 py-5 rounded-md font-display font-bold text-sm uppercase tracking-widest hover:bg-surface-container-highest active:scale-95 transition-all">
+                            View Portfolio
+                        </button>
+</div>
+</div>
+<div class="lg:col-span-4 hidden lg:flex items-center justify-center">
+<div class="relative w-full aspect-square">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary-container to-secondary-container opacity-20 blur-3xl animate-pulse"></div>
+<img alt="Abstract architectural software visualization" class="w-full h-full object-cover rounded-xl grayscale opacity-60 mix-blend-screen" data-alt="Futuristic 3D visualization of floating geometric architectural elements in shades of deep indigo and charcoal, high-end technical aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKl6HFgfhXBHPnGysR3nCvT0nzZVEqgd7MiYc0ycyiRwwyTAXZIBB5VuuGOAxbad0neISi8moXwkIYOLQA1vahvuz0cuxuXoKZ9dFgua3h-XaGTIRD90BHrbc-kv0F32D5RCdkwXFmwZq4pO8JjZleZnr4rfquc3t8J-fmpc1FuqJHhJEsdPUqRHI6vTW6273-cqNP2FNhOd8AK6G8iP6Tg8XeUyS2aRNkhmzgSCsDH7lVYXwoBz4w0lsz3wRbHK-j_5YF57pfKck"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section: Bento Grid -->
+<section class="py-32 px-10 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div class="max-w-2xl">
+<h2 class="font-display font-extrabold text-4xl md:text-5xl tracking-tighter text-on-surface mb-6">Our Specializations</h2>
+<p class="text-on-surface-variant text-lg font-light">Precision-engineered solutions tailored for complex enterprise requirements, from core infrastructure to fluid user interfaces.</p>
+</div>
+<div class="pb-2">
+<span class="material-symbols-outlined text-6xl text-primary/20">architecture</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Service Card 1 -->
+<div class="group bg-surface-container-high p-10 rounded-xl transition-all duration-500 hover:-translate-y-2 hover:bg-surface-container-highest">
+<div class="mb-8 inline-flex items-center justify-center w-16 h-16 rounded-lg bg-surface-container-lowest text-primary">
+<span class="material-symbols-outlined text-3xl">developer_mode_tv</span>
+</div>
+<h3 class="font-display font-bold text-2xl text-on-surface mb-4">Custom Software Development</h3>
+<p class="text-on-surface-variant leading-relaxed mb-8">End-to-end bespoke solutions designed for high performance and long-term maintainability.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase font-bold tracking-widest rounded-full">Python</span>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase font-bold tracking-widest rounded-full">Go</span>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase font-bold tracking-widest rounded-full">React</span>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="group bg-surface-container-high p-10 rounded-xl transition-all duration-500 hover:-translate-y-2 hover:bg-surface-container-highest">
+<div class="mb-8 inline-flex items-center justify-center w-16 h-16 rounded-lg bg-surface-container-lowest text-primary">
+<span class="material-symbols-outlined text-3xl">cloud_done</span>
+</div>
+<h3 class="font-display font-bold text-2xl text-on-surface mb-4">Cloud Infrastructure</h3>
+<p class="text-on-surface-variant leading-relaxed mb-8">High-availability cloud architectures optimized for security, reliability, and cost-efficiency.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase font-bold tracking-widest rounded-full">AWS</span>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase font-bold tracking-widest rounded-full">Azure</span>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase font-bold tracking-widest rounded-full">Kubernetes</span>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="group bg-surface-container-high p-10 rounded-xl transition-all duration-500 hover:-translate-y-2 hover:bg-surface-container-highest">
+<div class="mb-8 inline-flex items-center justify-center w-16 h-16 rounded-lg bg-surface-container-lowest text-primary">
+<span class="material-symbols-outlined text-3xl">palette</span>
+</div>
+<h3 class="font-display font-bold text-2xl text-on-surface mb-4">UI/UX Design</h3>
+<p class="text-on-surface-variant leading-relaxed mb-8">Sophisticated interface designs that bridge the gap between complex logic and human intuition.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase font-bold tracking-widest rounded-full">Systems</span>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase font-bold tracking-widest rounded-full">Prototyping</span>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase font-bold tracking-widest rounded-full">Research</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section class="py-32 px-10">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-24">
+<h2 class="font-display font-black text-4xl md:text-6xl tracking-tighter text-on-surface mb-6">The Nocturnal Architects</h2>
+<p class="text-on-surface-variant text-lg max-w-2xl mx-auto font-light">Our team consists of veteran engineers and designers who thrive on solving "impossible" problems.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+<!-- Team Member 1 -->
+<div class="flex flex-col group">
+<div class="relative aspect-[3/4] mb-6 overflow-hidden rounded-lg bg-surface-container">
+<img alt="Senior Software Architect" class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105" data-alt="Portrait of a professional man in high-end tech setting, moody dark lighting with indigo rim light, minimal background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1BuJcc70AkIkmgj02Aoug8XatYyY7lOJXw1hOQc8gVL_girzEJI-TGMx0A1riq3BQ9ZrdSE83JpOXS9mESLITYcuNPDq4P3nDIr3np2B4Oe_XwP6vHASM_VOGzo_rQ7RQQaJ4ZYzx_VDl67G8xFaWapSfRANSNljslRqhep6Y4Ew3Yq6D4RMJMnb-f7J9wzjbixV0MAa2KZpYEcb78DHZCtbkTWi_CNg7Tf84vaibiMJlBo_AIKZ2--flkGkgPLCr3pnt7SV_YBw"/>
+</div>
+<h4 class="font-display font-bold text-xl text-on-surface">Marcus Thorne</h4>
+<span class="text-primary text-xs font-bold uppercase tracking-widest mt-1">Lead Cloud Architect</span>
+</div>
+<!-- Team Member 2 -->
+<div class="flex flex-col group">
+<div class="relative aspect-[3/4] mb-6 overflow-hidden rounded-lg bg-surface-container">
+<img alt="Head of Design" class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105" data-alt="Portrait of a professional woman with creative aesthetic, dark architectural office background, cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCloQX_X6qYPTFYRVhmoxYULJ5QGWYOgvtk9dIwHNsx5ie3sXt3cP14K_J2MG8aaN7UNKmN6EpkWsN7vcsqItHCqsQRf1YCTmJIUmrVjJHqR-pijl4GpzvI4qddkFgYV7wtDdJYa-h5HSsyZTfm3KO20PKaZ7YXEJlTdx5EgK88k_RilXBkWQbAealYO4K9AM8kNKXLXH2AsEnNB9y4PTmgMMrPWRIpu809yUrB9z0MXtXLvy7uUK7zXSl8a_kh_IHZSW1bumS_EZ8"/>
+</div>
+<h4 class="font-display font-bold text-xl text-on-surface">Elena Vance</h4>
+<span class="text-primary text-xs font-bold uppercase tracking-widest mt-1">Head of Product Design</span>
+</div>
+<!-- Team Member 3 -->
+<div class="flex flex-col group">
+<div class="relative aspect-[3/4] mb-6 overflow-hidden rounded-lg bg-surface-container">
+<img alt="DevOps Engineer" class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105" data-alt="Professional man in tech attire, dark server room background with subtle blue lights, sharp focused look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAlcW-38uZdGarcD4xE3CYdKICVeWXRhh19ZEPQvq9gqAniY78kx6bLct923OsBAVrj5l6E4hKr_sZRPnymnTpLrjg5tVMyPeHBHmNnBf0LPCaYmVGZj9joSX_Jtwc32NZBtJlP-aezM8qeRpr1zl4MOcgxZfFpBbIzjy3Zosox2oV7x1U77EA45Sbi6duYMg85XS4VLT3VzU4sUWACc7aU5miVS4lWDoVeT2YsIjdDzaZisEfQtiniJ5EvJ6Bj6J_lr_lcExJtz4"/>
+</div>
+<h4 class="font-display font-bold text-xl text-on-surface">Julian Rossi</h4>
+<span class="text-primary text-xs font-bold uppercase tracking-widest mt-1">DevOps Director</span>
+</div>
+<!-- Team Member 4 -->
+<div class="flex flex-col group">
+<div class="relative aspect-[3/4] mb-6 overflow-hidden rounded-lg bg-surface-container">
+<img alt="CTO" class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105" data-alt="Senior professional woman with authoritative presence, high-end corporate dark mode setting, elegant lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuuG9tI_0aE-5uOCbxgLqU7EP0rchQLCQxKJEa6R-KyqL80dpAjPmE4jIHYppS4GzYHu8cfAXcpE3Emu6iTUTq_2aBaBzTVpI4g1PN5sBqCCd2C-7qiOIDpeXUNtI1HTv0fjlvTSZs77aY0eKvv2zylGwUQ6GhoBuyijPOrpyCrcvudtdCSrIPmq0XP0Lf0MtXrotGSS7wiFjI8_EyrP9SwCW_VNL9A0HZLJAZuKzzNzXG0zESNsoa4bK50vpXR8VdbIdyyCof3g8"/>
+</div>
+<h4 class="font-display font-bold text-xl text-on-surface">Sarah Sterling</h4>
+<span class="text-primary text-xs font-bold uppercase tracking-widest mt-1">Chief Technology Officer</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-32 px-10 relative">
+<div class="max-w-5xl mx-auto glass-panel p-12 md:p-20 rounded-2xl relative overflow-hidden">
+<!-- Inner Decorative Glow -->
+<div class="absolute -bottom-20 -left-20 w-80 h-80 bg-primary-container/20 blur-[80px] rounded-full"></div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 relative z-10">
+<div>
+<h2 class="font-display font-black text-4xl text-on-surface mb-6 leading-tight">Ready to build something <span class="text-primary">extraordinary</span>?</h2>
+<p class="text-on-surface-variant mb-10 font-light leading-relaxed">Tell us about your project requirements and we'll reach out within 24 hours with a strategic perspective.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">mail</span>
+<span class="font-medium">contact@dacodes.consulting</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">pin_drop</span>
+<span class="font-medium">Corporate HQ: Silicon Valley / Remote</span>
+</div>
+</div>
+</div>
+<form class="space-y-6">
+<div class="space-y-1">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface/50 ml-1">Full Name</label>
+<input class="w-full bg-surface-container-lowest border-none focus:ring-1 focus:ring-primary rounded-md p-4 text-on-surface placeholder:text-outline-variant/40 transition-all" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface/50 ml-1">Work Email</label>
+<input class="w-full bg-surface-container-lowest border-none focus:ring-1 focus:ring-primary rounded-md p-4 text-on-surface placeholder:text-outline-variant/40 transition-all" placeholder="john@company.com" type="email"/>
+</div>
+<div class="space-y-1">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface/50 ml-1">Project Details</label>
+<textarea class="w-full bg-surface-container-lowest border-none focus:ring-1 focus:ring-primary rounded-md p-4 text-on-surface placeholder:text-outline-variant/40 transition-all" placeholder="How can we help you architect your next breakthrough?" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container py-5 rounded-md font-display font-black text-sm uppercase tracking-[0.2em] shadow-lg hover:brightness-110 active:scale-[0.99] transition-all" type="submit">
+                            Send Message
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 px-10 bg-[#131313] border-t border-[#464555]/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-manrope text-xl font-bold text-[#e5e2e1] mb-6">DaCodes</div>
+<p class="font-inter text-sm leading-relaxed text-[#e5e2e1]/50">Master builders of digital infrastructure, dedicated to engineering excellence for global enterprises.</p>
+</div>
+<div>
+<h5 class="text-[#c3c0ff] font-bold text-sm uppercase tracking-widest mb-6">Capabilities</h5>
+<ul class="space-y-4">
+<li><a class="font-inter text-sm text-[#e5e2e1]/50 hover:text-[#4f46e5] transition-colors" href="#">Architecture</a></li>
+<li><a class="font-inter text-sm text-[#e5e2e1]/50 hover:text-[#4f46e5] transition-colors" href="#">Engineering</a></li>
+<li><a class="font-inter text-sm text-[#e5e2e1]/50 hover:text-[#4f46e5] transition-colors" href="#">Strategy</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-[#c3c0ff] font-bold text-sm uppercase tracking-widest mb-6">Company</h5>
+<ul class="space-y-4">
+<li><a class="font-inter text-sm text-[#e5e2e1]/50 hover:text-[#4f46e5] transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-inter text-sm text-[#e5e2e1]/50 hover:text-[#4f46e5] transition-colors" href="#">Terms of Service</a></li>
+<li><a class="font-inter text-sm text-[#e5e2e1]/50 hover:text-[#4f46e5] transition-colors" href="#">Career Portal</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-[#c3c0ff] font-bold text-sm uppercase tracking-widest mb-6">Newsletter</h5>
+<p class="font-inter text-sm text-[#e5e2e1]/50 mb-4">Insights for technical leaders.</p>
+<div class="flex">
+<input class="bg-surface-container-low border-none rounded-l-md px-4 py-2 w-full text-sm text-on-surface focus:ring-1 focus:ring-primary" placeholder="Email" type="email"/>
+<button class="bg-primary-container text-on-primary-container px-4 py-2 rounded-r-md">
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-[#464555]/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="font-inter text-sm leading-relaxed text-[#e5e2e1]/30">
+                © 2024 DaCodes. Built by Nocturnal Architects.
+            </div>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-on-surface/20 cursor-pointer hover:text-primary transition-colors">terminal</span>
+<span class="material-symbols-outlined text-on-surface/20 cursor-pointer hover:text-primary transition-colors">monitoring</span>
+<span class="material-symbols-outlined text-on-surface/20 cursor-pointer hover:text-primary transition-colors">security</span>
+</div>
+</div>
+</footer>
+</body></html>
